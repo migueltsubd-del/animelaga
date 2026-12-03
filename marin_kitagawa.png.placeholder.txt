@@ -1,0 +1,1 @@
+Reemplaza este archivo con la textura real marin_kitagawa.png (128x128 o 256x256) para Marin Kitagawa.
